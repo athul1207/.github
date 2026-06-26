@@ -1,0 +1,12 @@
+name: first workflow
+
+on: 
+ workflow_dispatch:
+
+jobs: 
+ hello:
+  runs-on: ubuntu:latest
+
+   steps:
+    - name: new
+      run: echo " hello all, I am in"
